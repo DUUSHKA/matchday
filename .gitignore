@@ -1,0 +1,21 @@
+node_modules/
+dist/
+
+# secrets: only the example file belongs in git
+.env
+.env.*
+!.env.example
+
+# database dumps contain real accounts
+backups/
+*.sql
+!server/schema.sql
+
+# temporary files written by smoke-click.mjs
+.App.bak
+.smoke*
+.login*
+.create*
+.lucide-stub*
+
+*.log
